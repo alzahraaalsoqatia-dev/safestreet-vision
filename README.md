@@ -115,20 +115,3 @@ The project is divided into five main parts:
 * Support real-time image and video processing
 * Expand segmentation capabilities for multiple object classes
 * Deploy the pipeline as an interactive web application
-
----
-
-## Learning Outcomes
-
-Through this project, we gained practical experience with:
-
-* Dataset Collection and Preparation
-* Image Processing
-* Image Enhancement
-* Edge Detection
-* Image Classification
-* Object Detection
-* Image Segmentation
-* Computer Vision
-* Machine Learning Workflows
-* Performance Evaluation
